@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Camera Capture</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Student Camera Capture</h1>
+    <p id="message">Ready to start camera.</p>
+
+    <video id="camera" autoplay playsinline muted hidden></video>
+    <canvas id="canvas" hidden></canvas>
+    <img id="preview" alt="Captured photo" hidden>
+
+    <div class="controls">
+      <button id="openCamera">Open Camera</button>
+      <button id="capture" disabled>Take Photo</button>
+      <button id="retake" hidden>Retake</button>
+      <button id="confirm" hidden>Confirm Photo</button>
+    </div>
+  </main>
+  <script src="camera.js"></script>
+</body>
+</html>
